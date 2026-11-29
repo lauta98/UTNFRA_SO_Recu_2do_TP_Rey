@@ -1,0 +1,11 @@
+exit
+lsblk
+sudo useradd -s /bin/bash -m lautaro
+sudo passwd lautaro
+sudo su
+cd /etc/sudoers.d
+cat vagrant
+sudo su - lautaro
+sudo useradd -m -s /bin/bash lrey
+sudo passwd lrey
+sudo usermod -a -G sudo,docker lrey
